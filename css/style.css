@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* css boilarplate codelar */
+
+.container {
+  /* max-width: 1920px-385 * 2=1150px; */
+  max-width: 1150px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+a {
+  text-decoration: none;
+}
+
+.home-section {
+  display: inline-block;
+}
+
+.links {
+  margin-left: 398px;
+}
+
+.links a {
+  font-family: Roboto;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 164%;
+  letter-spacing: 10%;
+  color: #34547a;
+  margin-left: 42px;
+}
+
+.home {
+  padding-top: 53px;
+  background: #eeeff1;
+}
+
+.hero-container {
+  display: flex;
+}
+
+.hero {
+  padding-top: 162px;
+  padding-bottom: 146px;
+  background: #eeeff1;
+}
+
+.hero-section h1 {
+  font-family: Roboto;
+  font-weight: 500;
+  font-size: 48px;
+  line-height: 164%;
+  letter-spacing: 0%;
+  color: #000000;
+}
+
+.hero-section p {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 164%;
+  letter-spacing: 0%;
+  color: #727272;
+  width: 540px;
+}
+
+.hero-section button {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 16px;
+  color: white;
+  line-height: 164%;
+  letter-spacing: 10%;
+  text-align: center;
+  padding: 25px 41px;
+  background: #34547a;
+  border: none;
+}
+.hero-contents {
+  margin-left: 131px;
+}
+.name {
+  font-family: Roboto;
+  font-weight: 200;
+  font-size: 20px;
+  color: #727272;
+  line-height: 164%;
+  letter-spacing: 10%;
+  text-align: center;
+  padding: 20px 30px;
+
+  border: none;
+}
+h1 {
+  margin-bottom: 60px;
+}
+p {
+  margin-bottom: 60px;
+}
+.h-1 {
+  margin-top: 119px;
+  margin-left: 500px;
+  font-size: 40px;
+}
+.number {
+  width: 1520px;
+}
+.skill {
+  width: 1200px;
+  margin-left: 200px;
+  margin-top: 120px;
+}
+.h-2 {
+  padding-top: 100px;
+  margin-left: 600px;
+  font-size: 40px;
+}
+.div {
+  background-color: #eeeff1;
+}
+.names {
+  font-family: Roboto;
+  font-weight: 200;
+  font-size: 25px;
+  color: #727272;
+  line-height: 164%;
+  letter-spacing: 10%;
+  text-align: center;
+  padding: 20px 30px;
+}
+.img {
+  width: 1400px;
+  padding-left: 250px;
+  margin-bottom: 100px;
+}
+.project {
+  width: 1520px;
+  margin-top: 28px;
+}
+.client {
+  margin-top: 72px;
+  margin-bottom: 100px;
+  margin-left: 380px;
+  width: 1000px;
+}
+#div-1 {
+  background-color: #34547a;
+  color: white;
+}
+.footer {
+  padding-left: 1250px;
+}
+.h-3 {
+  padding-top: 50px;
+}
